@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+
+    <AssemblyName>Syncfusion.DocIODemos.Winforms.DigitalSignature</AssemblyName>
+    <RootNamespace>EssentialDocIOSamples</RootNamespace>
+
+    <DefineConstants>NETCORE</DefineConstants>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+
+    <Reference Include="Syncfusion.Compression.Base">
+      <HintPath>..\..\..\..\..\..\Bug Tasks\ES_880865_Numbers_base\ConsoleApp\bin\net10\Syncfusion.Compression.Base.dll</HintPath>
+    </Reference>
+
+    <Reference Include="Syncfusion.DocIO.Base">
+      <HintPath>..\..\..\..\..\..\Bug Tasks\ES_880865_Numbers_base\ConsoleApp\bin\net10\Syncfusion.DocIO.Base.dll</HintPath>
+    </Reference>
+
+    <Reference Include="Syncfusion.Markdown">
+      <HintPath>..\..\..\..\..\..\Bug Tasks\ES_880865_Numbers_base\ConsoleApp\bin\net10\Syncfusion.Markdown.dll</HintPath>
+    </Reference>
+
+    <Reference Include="Syncfusion.OfficeChart.Base">
+      <HintPath>..\..\..\..\..\..\Bug Tasks\ES_880865_Numbers_base\ConsoleApp\bin\net10\Syncfusion.OfficeChart.Base.dll</HintPath>
+    </Reference>
+
+    <Reference Include="Syncfusion.Shared.Base">
+      <HintPath>..\..\..\..\..\net10.0-windows\Syncfusion.Shared.Base.dll</HintPath>
+    </Reference>
+
+    <Reference Include="Syncfusion.Shared.Windows">
+      <HintPath>..\..\..\..\..\net10.0-windows\Syncfusion.Shared.Windows.dll</HintPath>
+    </Reference>
+
+    <Reference Include="Syncfusion.Telemetry">
+      <HintPath>..\..\..\..\..\net10.0-windows\Syncfusion.Telemetry.dll</HintPath>
+    </Reference>
+
+  </ItemGroup>
+    <ItemGroup>
+    <PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.12" />
+  </ItemGroup>
+
+</Project>
