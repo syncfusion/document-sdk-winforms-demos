@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XPStoPDF_NET47", "XPStoPDF_NET47.csproj", "{caa5f200-a1fe-453d-8e43-69f32bbab3f2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{caa5f200-a1fe-453d-8e43-69f32bbab3f2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{caa5f200-a1fe-453d-8e43-69f32bbab3f2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{caa5f200-a1fe-453d-8e43-69f32bbab3f2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{caa5f200-a1fe-453d-8e43-69f32bbab3f2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

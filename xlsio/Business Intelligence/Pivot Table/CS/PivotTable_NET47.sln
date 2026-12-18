@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PivotTable_NET47", "PivotTable_NET47.csproj", "{b298cb8a-6b5e-460f-a4b0-19427532326f}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{b298cb8a-6b5e-460f-a4b0-19427532326f}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{b298cb8a-6b5e-460f-a4b0-19427532326f}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{b298cb8a-6b5e-460f-a4b0-19427532326f}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{b298cb8a-6b5e-460f-a4b0-19427532326f}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

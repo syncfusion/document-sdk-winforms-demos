@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ComplexScript_NET47", "ComplexScript_NET47.csproj", "{717c49f1-7980-4689-8b88-8888fb843a6f}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{717c49f1-7980-4689-8b88-8888fb843a6f}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{717c49f1-7980-4689-8b88-8888fb843a6f}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{717c49f1-7980-4689-8b88-8888fb843a6f}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{717c49f1-7980-4689-8b88-8888fb843a6f}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RTL_Support_NET47", "RTL_Support_NET47.csproj", "{1e19a29a-39f0-48b6-b048-e22d5d014ed4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1e19a29a-39f0-48b6-b048-e22d5d014ed4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1e19a29a-39f0-48b6-b048-e22d5d014ed4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1e19a29a-39f0-48b6-b048-e22d5d014ed4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1e19a29a-39f0-48b6-b048-e22d5d014ed4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

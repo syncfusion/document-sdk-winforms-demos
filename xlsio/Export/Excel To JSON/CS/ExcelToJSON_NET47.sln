@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExcelToJSON_NET47", "ExcelToJSON_NET47.csproj", "{a69e03e2-9966-4624-b7cf-34f3fe5664e9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{a69e03e2-9966-4624-b7cf-34f3fe5664e9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{a69e03e2-9966-4624-b7cf-34f3fe5664e9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{a69e03e2-9966-4624-b7cf-34f3fe5664e9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{a69e03e2-9966-4624-b7cf-34f3fe5664e9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

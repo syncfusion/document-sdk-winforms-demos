@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12217.157 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DigitalSignatureValidation_NET10", "DigitalSignatureValidation_NET10.csproj", "{1C38C501-BD88-2D36-0276-A5A5CEBA05B7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C38C501-BD88-2D36-0276-A5A5CEBA05B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C38C501-BD88-2D36-0276-A5A5CEBA05B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C38C501-BD88-2D36-0276-A5A5CEBA05B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C38C501-BD88-2D36-0276-A5A5CEBA05B7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {619302C0-ED9A-4A7D-AA6F-ACC3E0E3DD02}
+	EndGlobalSection
+EndGlobal

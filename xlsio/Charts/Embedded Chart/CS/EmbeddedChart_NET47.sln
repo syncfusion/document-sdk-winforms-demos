@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmbeddedChart_NET47", "EmbeddedChart_NET47.csproj", "{492ce2d3-c9ac-4fd0-b69d-b08b6f49bf45}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{492ce2d3-c9ac-4fd0-b69d-b08b6f49bf45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{492ce2d3-c9ac-4fd0-b69d-b08b6f49bf45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{492ce2d3-c9ac-4fd0-b69d-b08b6f49bf45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{492ce2d3-c9ac-4fd0-b69d-b08b6f49bf45}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

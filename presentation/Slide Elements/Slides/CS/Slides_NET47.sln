@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Slides_NET47", "Slides_NET47.csproj", "{dab17b48-4d06-43b0-8ac5-f15ddee1561b}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{dab17b48-4d06-43b0-8ac5-f15ddee1561b}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{dab17b48-4d06-43b0-8ac5-f15ddee1561b}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{dab17b48-4d06-43b0-8ac5-f15ddee1561b}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{dab17b48-4d06-43b0-8ac5-f15ddee1561b}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

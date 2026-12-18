@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImportFromGrid_WindowsXlsIO_NET47", "ImportFromGrid_WindowsXlsIO_NET47.csproj", "{e453ec21-3ff0-4451-849c-a44fb8461b72}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{e453ec21-3ff0-4451-849c-a44fb8461b72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e453ec21-3ff0-4451-849c-a44fb8461b72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{e453ec21-3ff0-4451-849c-a44fb8461b72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{e453ec21-3ff0-4451-849c-a44fb8461b72}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

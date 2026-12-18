@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindAndReplace_NET47", "FindAndReplace_NET47.csproj", "{0a7a37da-a097-4de1-8ac7-684b056b35fc}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0a7a37da-a097-4de1-8ac7-684b056b35fc}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0a7a37da-a097-4de1-8ac7-684b056b35fc}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0a7a37da-a097-4de1-8ac7-684b056b35fc}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0a7a37da-a097-4de1-8ac7-684b056b35fc}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

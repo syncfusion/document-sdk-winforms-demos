@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextExtraction_NET47", "TextExtraction_NET47.csproj", "{c5513c5e-210c-490d-9955-437a4e691ffd}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{c5513c5e-210c-490d-9955-437a4e691ffd}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{c5513c5e-210c-490d-9955-437a4e691ffd}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{c5513c5e-210c-490d-9955-437a4e691ffd}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{c5513c5e-210c-490d-9955-437a4e691ffd}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

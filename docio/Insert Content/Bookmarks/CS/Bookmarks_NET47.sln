@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bookmarks_NET47", "Bookmarks_NET47.csproj", "{4d76445c-fd07-4302-97c5-bc1f1b41ad9c}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4d76445c-fd07-4302-97c5-bc1f1b41ad9c}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4d76445c-fd07-4302-97c5-bc1f1b41ad9c}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4d76445c-fd07-4302-97c5-bc1f1b41ad9c}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4d76445c-fd07-4302-97c5-bc1f1b41ad9c}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

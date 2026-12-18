@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LetterFormatting_NET47", "LetterFormatting_NET47.csproj", "{cfc56562-8b21-4255-935c-8da542ec94be}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{cfc56562-8b21-4255-935c-8da542ec94be}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{cfc56562-8b21-4255-935c-8da542ec94be}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{cfc56562-8b21-4255-935c-8da542ec94be}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{cfc56562-8b21-4255-935c-8da542ec94be}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WaterMark_NET47", "WaterMark_NET47.csproj", "{cbf41f8e-25b9-430e-b712-d1484d0c7fbc}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{cbf41f8e-25b9-430e-b712-d1484d0c7fbc}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{cbf41f8e-25b9-430e-b712-d1484d0c7fbc}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{cbf41f8e-25b9-430e-b712-d1484d0c7fbc}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{cbf41f8e-25b9-430e-b712-d1484d0c7fbc}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

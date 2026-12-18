@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TableInsertion_NET47", "TableInsertion_NET47.csproj", "{e575ec62-2179-4bc6-bdcd-66dd3aedb02d}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{e575ec62-2179-4bc6-bdcd-66dd3aedb02d}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e575ec62-2179-4bc6-bdcd-66dd3aedb02d}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{e575ec62-2179-4bc6-bdcd-66dd3aedb02d}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{e575ec62-2179-4bc6-bdcd-66dd3aedb02d}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

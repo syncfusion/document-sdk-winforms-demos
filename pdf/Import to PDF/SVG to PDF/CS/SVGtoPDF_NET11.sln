@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SVGtoPDF_NET11", "SVGtoPDF_NET11.csproj", "{{AF88FB67-52C4-4A53-9F15-ED9AB9BA5E50}}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{{AF88FB67-52C4-4A53-9F15-ED9AB9BA5E50}}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{{AF88FB67-52C4-4A53-9F15-ED9AB9BA5E50}}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{{AF88FB67-52C4-4A53-9F15-ED9AB9BA5E50}}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{{AF88FB67-52C4-4A53-9F15-ED9AB9BA5E50}}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExcelDataToChart_NET47", "ExcelDataToChart_NET47.csproj", "{c14dc40c-582c-4281-a3fe-a9e0aa207b1d}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{c14dc40c-582c-4281-a3fe-a9e0aa207b1d}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{c14dc40c-582c-4281-a3fe-a9e0aa207b1d}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{c14dc40c-582c-4281-a3fe-a9e0aa207b1d}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{c14dc40c-582c-4281-a3fe-a9e0aa207b1d}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

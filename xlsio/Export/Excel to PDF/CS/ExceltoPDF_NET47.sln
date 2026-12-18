@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExceltoPDF_NET47", "ExceltoPDF_NET47.csproj", "{3c38a1c1-a7d4-4c22-83f6-f23a0bd4deb4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3c38a1c1-a7d4-4c22-83f6-f23a0bd4deb4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3c38a1c1-a7d4-4c22-83f6-f23a0bd4deb4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3c38a1c1-a7d4-4c22-83f6-f23a0bd4deb4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3c38a1c1-a7d4-4c22-83f6-f23a0bd4deb4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

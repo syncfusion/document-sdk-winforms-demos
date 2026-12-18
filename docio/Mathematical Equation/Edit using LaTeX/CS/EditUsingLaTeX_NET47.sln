@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EditUsingLaTeX_NET47", "EditUsingLaTeX_NET47.csproj", "{bd3ecfee-16cd-43ed-a695-a2234cb5a96a}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{bd3ecfee-16cd-43ed-a695-a2234cb5a96a}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{bd3ecfee-16cd-43ed-a695-a2234cb5a96a}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{bd3ecfee-16cd-43ed-a695-a2234cb5a96a}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{bd3ecfee-16cd-43ed-a695-a2234cb5a96a}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

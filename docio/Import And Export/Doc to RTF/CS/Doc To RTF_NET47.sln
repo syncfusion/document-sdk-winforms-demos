@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Doc To RTF_NET47", "Doc To RTF_NET47.csproj", "{27c92146-82d0-42a3-8d40-e290b030fac2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27c92146-82d0-42a3-8d40-e290b030fac2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27c92146-82d0-42a3-8d40-e290b030fac2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27c92146-82d0-42a3-8d40-e290b030fac2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27c92146-82d0-42a3-8d40-e290b030fac2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Slicer_NET47", "Slicer_NET47.csproj", "{5bd6ddc4-851c-42c1-84a8-1c1def3d83d3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5bd6ddc4-851c-42c1-84a8-1c1def3d83d3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5bd6ddc4-851c-42c1-84a8-1c1def3d83d3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5bd6ddc4-851c-42c1-84a8-1c1def3d83d3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5bd6ddc4-851c-42c1-84a8-1c1def3d83d3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

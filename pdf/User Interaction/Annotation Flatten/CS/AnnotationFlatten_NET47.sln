@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnnotationFlatten_NET47", "AnnotationFlatten_NET47.csproj", "{2ddba40d-c7c7-4186-b61f-539a6b420739}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2ddba40d-c7c7-4186-b61f-539a6b420739}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ddba40d-c7c7-4186-b61f-539a6b420739}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ddba40d-c7c7-4186-b61f-539a6b420739}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ddba40d-c7c7-4186-b61f-539a6b420739}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

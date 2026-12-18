@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Invoice_NET47", "Invoice_NET47.csproj", "{ada563d4-ce50-4d1e-90c0-fbcf20d8c9cb}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ada563d4-ce50-4d1e-90c0-fbcf20d8c9cb}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ada563d4-ce50-4d1e-90c0-fbcf20d8c9cb}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ada563d4-ce50-4d1e-90c0-fbcf20d8c9cb}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ada563d4-ce50-4d1e-90c0-fbcf20d8c9cb}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

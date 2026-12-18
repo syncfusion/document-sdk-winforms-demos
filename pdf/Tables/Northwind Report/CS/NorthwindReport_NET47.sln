@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthwindReport_NET47", "NorthwindReport_NET47.csproj", "{136ecd92-6b8d-478b-a797-670b00c67c00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{136ecd92-6b8d-478b-a797-670b00c67c00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{136ecd92-6b8d-478b-a797-670b00c67c00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{136ecd92-6b8d-478b-a797-670b00c67c00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{136ecd92-6b8d-478b-a797-670b00c67c00}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Encrypt Decrypt_NET47", "Encrypt Decrypt_NET47.csproj", "{ae245570-bc25-4886-9ef6-7331d22ad2a9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ae245570-bc25-4886-9ef6-7331d22ad2a9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ae245570-bc25-4886-9ef6-7331d22ad2a9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ae245570-bc25-4886-9ef6-7331d22ad2a9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ae245570-bc25-4886-9ef6-7331d22ad2a9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
